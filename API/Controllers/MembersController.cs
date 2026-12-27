@@ -5,6 +5,7 @@ using Microsoft.AspNetCore.Mvc;
 
 namespace API.Controllers;
 
+[Authorize]
 public class MembersController(IMemberRepository memberRepository) : BaseApiController
 {
     [HttpGet]
